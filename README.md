@@ -1,8 +1,8 @@
 # Alanna Doherty
 
-Ongoing research with Prof. Siobhan McClean @ UCD Conway Institute · MSc Technologies and Analytics in Precision Medicine @ RCSI · BSc Microbiology, Ranked 1st Overall @ UCD
+Ongoing research with Prof. Siobhan McClean @ UCD Conway Institute · MSc Technologies and Analytics in Precision Medicine @ RCSI · BSc Microbiology, Ranked 1st Overall @ UCD and RCSI
 
-Interested in immunology, the microbiome, and computational approaches to precision medicine.
+Interested in immunology, the microbiome, and how computational approaches facilitate precision medicine.
 
 - Email: alladagiant@gmail.com
 - LinkedIn: https://www.linkedin.com/in/alanna-doherty8/
@@ -14,29 +14,25 @@ Interested in immunology, the microbiome, and computational approaches to precis
 I combine a microbiology and immunology background with computational biology, data analytics, and machine learning. I enjoy working in high-performance teams and tackling technical and operational challenges, with experience spanning wet-lab projects and real-world ML systems.
 
 ---
-
 ## Research
 
 ### [Spatial omics and chemotherapy response](https://github.com/dohertyA7551/Research-Project)
 
-**MSc TAPM, RCSI, with Prof. Jochen Prehn**
+**MSc thesis, RCSI, with Prof. Jochen Prehn**
 
 **Title:** Integrating Spatial Omics, Signal Transduction Pathway Analysis, and Machine Learning to Predict Chemotherapy Response in Colorectal Cancer
 
 Colorectal cancer has high global incidence and mortality, yet fewer than 20% of stage III patients respond to 5-FU-based chemotherapy. This project integrates bulk transcriptomics, spatial single-cell proteomics, and clinical covariates to predict chemotherapy response and identify novel biomarkers rooted in the tumour microenvironment.
 
-- RNA-seq pre-processing, QC, and pathway-level signatures (e.g. proliferation, apoptosis, EMT).
-- Spatial feature engineering from stained tissue sections (cell identity, state, and neighbourhoods).
-- Supervised and deep learning models for multimodal prediction and model interpretability.
+- Integrated bulk transcriptomics and spatial proteomics to identify immunological patterns associated with therapeutic response.
+- Linked PROGENy pathway metaclusters to disease-free survival using random survival forests.
+- Identified a high-risk phenotype: immune cold, metabolically dysregulated and apoptosis-deficient.
 
 ### Bacterial adaptation in cystic fibrosis
 
 **UCD, with Prof. Siobhan McClean**
 
-Undergraduate project typing previously undefined *Burkholderia cenocepacia* colony variants from chronic infection. Now continuing in the same lab with a multi-omic analysis of *Pseudomonas aeruginosa* adaptation, in progress.
-
----
-
+Undergraduate project typing previously undefined *Burkholderia cenocepacia* colony variants from chronic infection. Continuing in the same lab with a multi-omic analysis of *Pseudomonas aeruginosa* adaptation.
 ## Projects
 
 - [RNA-seq analysis of APR-246 response in TP53-mutant cancer](https://github.com/dohertyA7551/RNA-seq-Analysis-of-APR-246-Response-in-TP53-Mutant-Cancer) · Slurm HPC pipeline, limma-voom, KEGG enrichment
