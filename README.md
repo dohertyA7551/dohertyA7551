@@ -1,39 +1,50 @@
-## Hi there 👋
-
-
 # Alanna Doherty
 
-MSc Technologies and Analytics in Precision Medicine @ RCSI · BSc Microbiology Ranked 1st Overall @ UCD. 
+Ongoing research with Prof. Siobhan McClean @ UCD Conway Institute · MSc Technologies and Analytics in Precision Medicine @ RCSI · BSc Microbiology, Ranked 1st Overall @ UCD
+
 Interested in immunology, the microbiome, and computational approaches to precision medicine.
 
-- Email: alladagiant@gmail.com  
+- Email: alladagiant@gmail.com
 - LinkedIn: https://www.linkedin.com/in/alanna-doherty8/
 
 ---
 
 ## About me
 
-I combine a microbiology and immunology background with computational biology, data analytics, and machine learning. I enjoy working in high‑performance teams and tackling technical and operational challenges, with experience from wet‑lab projects to real‑world ML systems. 
+I combine a microbiology and immunology background with computational biology, data analytics, and machine learning. I enjoy working in high-performance teams and tackling technical and operational challenges, with experience spanning wet-lab projects and real-world ML systems.
 
 ---
 
 ## Research
 
-### Spatial omics & chemotherapy response (MSc TAPM)
+### [Spatial omics and chemotherapy response](https://github.com/dohertyA7551/Research-Project)
+
+**MSc TAPM, RCSI, with Prof. Jochen Prehn**
 
 **Title:** Integrating Spatial Omics, Signal Transduction Pathway Analysis, and Machine Learning to Predict Chemotherapy Response in Colorectal Cancer
 
-Colorectal cancer has high global incidence and mortality, yet fewer than 20% of stage III patients respond to 5‑FU–based chemotherapy. This project integrates bulk transcriptomics, spatial single‑cell proteomics, and clinical covariates to predict chemotherapy response and identify novel biomarkers rooted in the tumour microenvironment.
+Colorectal cancer has high global incidence and mortality, yet fewer than 20% of stage III patients respond to 5-FU-based chemotherapy. This project integrates bulk transcriptomics, spatial single-cell proteomics, and clinical covariates to predict chemotherapy response and identify novel biomarkers rooted in the tumour microenvironment.
 
-- RNA‑seq pre‑processing, QC, and pathway‑level signatures (e.g. proliferation, apoptosis, EMT). 
-- Spatial feature engineering from stained tissue sections (cell identity, state, and neighbourhoods). 
-- Supervised / deep learning models for multimodal prediction and model interpretability.
+- RNA-seq pre-processing, QC, and pathway-level signatures (e.g. proliferation, apoptosis, EMT).
+- Spatial feature engineering from stained tissue sections (cell identity, state, and neighbourhoods).
+- Supervised and deep learning models for multimodal prediction and model interpretability.
 
-### Equine colic detection system
-ML‑based early‑warning system using video behaviour data; dataset curation and CVAT annotation (bounding boxes, events, posture transitions).
-    
-### Burkholderia cenocepacia in CF
-UCD research project on bacterial adaptation in chronic infection, typing previously undefined colony variants. 
+### Bacterial adaptation in cystic fibrosis
+
+**UCD, with Prof. Siobhan McClean**
+
+Undergraduate project typing previously undefined *Burkholderia cenocepacia* colony variants from chronic infection. Now continuing in the same lab with a multi-omic analysis of *Pseudomonas aeruginosa* adaptation, in progress.
+
+---
+
+## Projects
+
+- [RNA-seq analysis of APR-246 response in TP53-mutant cancer](https://github.com/dohertyA7551/RNA-seq-Analysis-of-APR-246-Response-in-TP53-Mutant-Cancer) · Slurm HPC pipeline, limma-voom, KEGG enrichment
+- [Clinical and demographic predictors of diabetes](https://github.com/dohertyA7551/Clinical-and-demographic-factors-predicting-the-development-of-diabetes-) · logistic regression, AUC 0.86, threshold tuning with Youden's J
+- [Proteomic analysis of immune checkpoint markers](https://github.com/dohertyA7551/Proteomic-Analysis-of-Immune-Checkpoint-Markers) · four checkpoint proteins across two PARP-inhibitor arms, pre and post treatment
+- [Equine colic early-warning system](https://github.com/dohertyA7551/Equine-Colic-Detection) · PyTorch video behaviour classifier on CVAT-annotated posture and event data
+- [The List](https://github.com/dohertyA7551/Grocery-List) · real-time shared grocery list PWA on Firebase Realtime Database and Hosting
+- [Electronic health record](https://github.com/dohertyA7551/Electronic-Health-Record) · object-oriented patient record system in Python, group project
 
 ---
 
