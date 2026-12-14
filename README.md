@@ -7,11 +7,7 @@ Interested in immunology, the microbiome, and how computational approaches facil
 - Email: alladagiant@gmail.com
 - LinkedIn: https://www.linkedin.com/in/alanna-doherty8/
 - Website: https://dohertya7551.github.io/
----
 
-## About me
-
-I combine a microbiology and immunology background with computational biology, data analytics, and machine learning. I enjoy working in high-performance teams and tackling technical and operational challenges, with experience spanning wet-lab projects and real-world ML systems.
 
 ---
 ## Research
